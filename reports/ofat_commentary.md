@@ -1,0 +1,1 @@
+Run 0 pass^1 was 43.0% and Run 3 reached 90.0%, a gap of +47.0 percentage points. The changes were Harness +24.0 pp (+51.1% of the gap), Simulator +7.0 pp (+14.9% of the gap), Model +16.0 pp (+34.0% of the gap). Fixing Harness is priority #1 by absolute change. The replication residual (GV reference 90.0% minus Run 3) was +0.0 pp.
